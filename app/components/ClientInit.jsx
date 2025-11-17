@@ -1,6 +1,7 @@
 'use client';
 import { useEffect } from 'react';
 import toast from 'react-hot-toast';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function ClientInit() {
   useEffect(() => {
@@ -50,5 +51,5 @@ export default function ClientInit() {
     };
   }, []);
 
-  return null;
+  return <Analytics />;
 }
